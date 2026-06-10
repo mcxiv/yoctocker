@@ -1,11 +1,11 @@
-FROM ubuntu:20.04
+FROM ubuntu:22.04
 ARG DEBIAN_FRONTEND=noninteractive
 
 # Install required packages according to Yocto Quick Start
 RUN apt -y update && \
     apt -y install gawk wget git-core diffstat unzip texinfo gcc-multilib \
     build-essential chrpath socat cpio python3 python3-pip python3-pexpect \
-    xz-utils debianutils iputils-ping libsdl1.2-dev xterm zstd liblz4-tool
+    xz-utils debianutils iputils-ping libsdl1.2-dev xterm zstd liblz4-tool sudo time
 
 # Install missing packages file and locales
 RUN apt -y install file locales
