@@ -1,0 +1,11 @@
+{
+  "defaultAction": "SCMP_ACT_ALLOW",
+  "syscalls": [
+    {
+      "names": ["openat2"],
+      "action": "SCMP_ACT_ERRNO",
+      "errnoRet": 38,
+      "comment": "ENOSYS: force tar (CVE-2026-5704 fix) to fall back to openat, which Yocto pseudo intercepts"
+    }
+  ]
+}
